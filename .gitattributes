@@ -1,0 +1,9 @@
+# Normalize line endings across platforms.
+* text=auto eol=lf
+
+# Python tools stay LF.
+*.py text eol=lf
+
+# Keep shortcuts/binaries untouched (none ship, but future-proof).
+*.lnk binary
+*.png binary
