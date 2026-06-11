@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.lnk
+desktop.ini
+
+# Local agent state (keep settings.json; ignore local overrides)
+.claude/settings.local.json
+.claude/*.local.json
+
+# In-flight systems are user data — do not commit work that travels the line.
+# Stations ship empty. Uncomment if you want to keep your systems out of git:
+# 01_design/01_scope/*/
+# 01_design/02_design/*/
+# 01_design/03_review/*/
+# 01_design/04_manufacturing-kickoff/*/
+# 02_factory-floor/**/*/
+# 03_deployment/01_live-systems/*/
+# 03_deployment/03_retired-systems/*/
